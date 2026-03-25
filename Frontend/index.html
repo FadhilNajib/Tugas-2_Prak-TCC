@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Notes - Fullstack</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header class="header">
+            <h1>My Notes</h1>
+            <button class="btn-tambah" onclick="bukaInput()">+ Catatan Baru</button>
+        </header>
+
+        <div id="tempatCatatan" class="notes-grid"></div>
+    </div>
+
+    <div id="popupInput" class="popup">
+        <div class="isi-popup">
+            <span class="tombol-tutup" onclick="tutupInput()">&times;</span>
+            <h2 id="judulPopup">Tambah Data</h2>
+            <input type="hidden" id="idCatatan">
+            <input type="text" id="inputJudul" placeholder="Judul Catatan...">
+            <textarea id="inputIsi" placeholder="Tulis isi catatan di sini..." rows="8"></textarea>
+            <button class="btn-simpan" onclick="simpanData()">Simpan Sekarang</button>
+        </div>
+    </div>
+
+<div id="popupBaca" class="popup">
+    <div class="isi-popup">
+        <span class="tombol-tutup" onclick="tutupBaca()">&times;</span>
+        <h2 id="tampilJudul" style="margin-right: 20px;"></h2>
+        <p class="info-tanggal">Dibuat: <span id="tampilTanggal"></span></p>
+        <hr>
+        
+        <div class="scroll-area">
+            <div id="tampilIsi" class="isi-detail"></div>
+        </div>
+    </div>
+</div>
+    <script src="script.js"></script>
+</body>
+</html>

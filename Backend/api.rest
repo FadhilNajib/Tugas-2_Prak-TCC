@@ -1,0 +1,36 @@
+### 🔹 GET semua catatan
+GET http://localhost:3000/api/v1/Notes
+Content-Type: application/json
+
+
+### 🔹 GET satu catatan (by id)
+GET http://localhost:3000/api/v1/Notes/2
+Content-Type: application/json
+
+
+### 🔹 POST tambah catatan
+POST http://localhost:3000/api/v1/Notes
+Content-Type: application/json
+
+{
+    "judul": "Catatan pertama",
+    "isi": "Ini isi catatan pertama"
+}
+
+
+### 🔹 PUT edit catatan
+PUT http://localhost:3000/api/v1/Notes/1
+Content-Type: application/json
+
+{
+    "judul": "Catatan diupdate",
+    "isi": "Isi catatan sudah diperbarui"
+}
+
+
+### 🔹 DELETE hapus catatan
+DELETE http://localhost:3000/api/v1/Notes/1
+Content-Type: application/json
+
+
+
