@@ -32,6 +32,18 @@ const getAllNotes = async (req, res) => {
     }
 };
 
+const getNoteById = async (req, res) => {
+  const { id } = req.params;
+
+  const note = await notesModels.findById(id);
+
+  if (!note) {
+    return res.status(404).json({ message: "Note tidak ditemukan" });
+  }
+
+  res.json(note);
+};
+
 // UPDATE
 const updateNote = async (req, res) => {
     try {
@@ -75,6 +87,7 @@ const deleteNote = async (req, res) => {
 module.exports = {
     createNote,
     getAllNotes,
+    getNoteById,
     updateNote,
     deleteNote
 };

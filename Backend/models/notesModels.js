@@ -12,6 +12,13 @@ const findAll = async () => {
     });
 };
 
+// Fungsi Find By ID
+const findById = async (id) => {
+    return await Notes.findByPk(id, {
+        attributes: ['id', 'judul', 'isi', 'tanggal_dibuat']
+    });
+};
+
 // Fungsi Update
 const updateById = async (id, notesData) => {
     return await Notes.update(notesData, {
@@ -26,4 +33,4 @@ const deleteById = async (id) => {
     });
 };
 
-module.exports = { create, findAll, updateById, deleteById };
+module.exports = { create, findAll,findById, updateById, deleteById };
