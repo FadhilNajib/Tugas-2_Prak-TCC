@@ -1,4 +1,4 @@
-const ALAMAT_API = "http://localhost:3000/api/v1/notes";
+const ALAMAT_API = CONFIG.API_URL;
 
 async function ambilData() {
     try {
